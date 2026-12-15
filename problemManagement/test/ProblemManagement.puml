@@ -1,0 +1,33 @@
+@startuml
+
+class Person {
+    - problems : List<Problem>
+    + addProblem(problem : Problem) : void
+    + solveProblem(problem : Problem) : void
+    + tellProblems() : List<Problem>
+}
+
+class Problem {
+    - name : String
+    - type : ProblemType
+    - isSolved : boolean
+
+    + Problem(name : String, type : ProblemType)
+    + getName() : String
+    + getType() : ProblemType
+    + isSolved() : boolean
+    + solve() : void
+}
+
+enum ProblemType {
+    FINANCIAL
+    SPIRITUAL
+    EDUCATION
+    BUSINESS
+    TECHNICAL
+}
+
+Person "1" o-- "0..*" Problem
+Problem --> ProblemType
+
+@enduml
