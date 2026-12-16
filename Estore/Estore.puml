@@ -1,0 +1,105 @@
+@startuml
+
+skinparam classAttributeIconSize 0
+hide methods
+
+class Estore {
+    - users : List<User>
+}
+
+class User {
+    - age : int
+    - emailAddress : String
+    - homeAddress : Address
+    - name : String
+    - password : String
+    - phoneNumber : String
+}
+
+class Customer {
+    - billingInformation : List<BillingInformation>
+    - shoppingCart : ShoppingCart
+}
+
+class Seller {
+}
+
+class Admin {
+}
+
+class Address {
+    - cityName : String
+    - countryName : String
+    - houseNumber : String
+    - street : String
+    - state : String
+}
+
+class ShoppingCart {
+    - items : List<Item>
+}
+
+class Item {
+    - quantity : int
+    - product : Product
+}
+
+class Product {
+    - productId : String
+    - productName : String
+    - price : double
+    - productDescription : String
+    - productCategory : ProductCategory
+}
+
+enum ProductCategory {
+    ELECTRONICS
+    GROCERIES
+    UTENSILS
+    CLOTHING
+}
+
+class BillingInformation {
+    - receiverPhoneNumber : String
+    - receiverName : String
+    - deliveryAddress : Address
+    - creditCard : CreditCard
+}
+
+class CreditCard {
+    - cvv : String
+    - expirationYear : int
+    - expirationMonth : int
+    - cardNumber : String
+    - nameOnCard : String
+    - cardType : CardType
+}
+
+enum CardType {
+    MASTER_CARD
+    VISA_CARD
+    VERVE
+    AMERICAN_EXPRESS
+}
+
+User <|-- Customer
+User <|-- Seller
+User <|-- Admin
+
+Estore --> "0..*" User
+User --> "1" Address
+
+Customer --> "0..*" BillingInformation
+Customer --> "1" ShoppingCart
+
+ShoppingCart *-- "0..*" Item
+Item --> "1" Product
+
+Product --> ProductCategory
+
+BillingInformation --> "1" Address
+BillingInformation --> "1" CreditCard
+
+CreditCard --> CardType
+
+@enduml
