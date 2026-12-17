@@ -7,15 +7,23 @@ public class AccountApp {
     }
 
     public void depositAccount(int amount) {
+        if (amount <= 0) {
+            throw new InvalidAmountException("Invalid deposit amount");
+        }
         balance += amount;
     }
 
     public void withdraw(int amount) {
-        if (balance >= amount) {
+        if (amount <= 0) {
+            throw new InvalidAmountException("Invalid withdrawal amount");
+        }
+        if (amount > balance) {
+            throw new InsufficientFundsException("Insufficient funds");
+        }
             balance -= amount;
 
         }
-    }
+
 
     public boolean checkPassword(String mag24) {
 
@@ -31,9 +39,11 @@ public class AccountApp {
         }
     }
         public void withdraw(int amount, String pin) {
-            if (checkPassword(pin) && amount > 0 && amount <= getAccount()) {
-                withdraw(amount);
-            }
+        if(!checkPassword(pin)) {
+            throw new InvalidPinException("Incorrect pin");
+        }
+        withdraw(amount);
+
         }
 
     public void add(AccountApp account) {
