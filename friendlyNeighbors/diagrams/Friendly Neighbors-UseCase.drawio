@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="V0aJ0Cky-4vFDOmGosyk">
+    <mxGraphModel dx="2060" dy="994" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <object label="" Admin="Resident&#xa;" id="0">
+          <mxCell />
+        </object>
+        <mxCell id="1" parent="0" />
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;align=left;verticalAlign=top;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Friendly Neighbors system&lt;/font&gt;" vertex="1">
+          <mxGeometry height="790" width="440" x="197" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-26" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;" target="bZ0YGP44XfJyw_8XLoZ4-5">
+          <mxGeometry relative="1" x="-0.3031" as="geometry">
+            <mxPoint x="190" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-42" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-15">
+          <mxGeometry relative="1" x="-0.0033" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-46" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-19">
+          <mxGeometry relative="1" x="-0.0009" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Admin" vertex="1">
+          <mxGeometry height="197" width="130" x="40" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-47" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-23">
+          <mxGeometry relative="1" x="0.0049" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-48" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-24">
+          <mxGeometry relative="1" x="0.0061" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-49" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-25">
+          <mxGeometry relative="1" x="0.0038" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Resident" vertex="1">
+          <mxGeometry height="210" width="130" x="680" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Register Resident&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="270" x="275" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Assign Bills&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="270" x="275" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Record Payment&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="270" x="275" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;View All Outstanding Balances&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="270" x="282" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Create Bills&lt;/font&gt;" vertex="1">
+          <mxGeometry height="62" width="270" x="275" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;View assigned Bills&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="260" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;View Payment History&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="270" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;View Outstanding Balance&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="270" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-43" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-22">
+          <mxGeometry relative="1" x="-0.0053" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-44" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.056;entryY=0.397;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-17">
+          <mxGeometry relative="1" x="-0.0001" as="geometry" />
+        </mxCell>
+        <mxCell id="bZ0YGP44XfJyw_8XLoZ4-45" edge="1" parent="1" source="bZ0YGP44XfJyw_8XLoZ4-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.062;entryY=0.39;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="bZ0YGP44XfJyw_8XLoZ4-18">
+          <mxGeometry relative="1" x="0.003" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
