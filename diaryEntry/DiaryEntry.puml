@@ -1,0 +1,51 @@
+@startuml
+
+class Diary {
+    - username: String {readOnly}
+    - password: String {readOnly}
+    - isLocked: boolean = true
+    - entries: List<Entry>
+    - nextEntryId: int = 1
+
+
+    + Diary(username: String, password: String)
+    + isLocked(): boolean
+    + unLockDiary(password: String): void
+    + lockDiary(): void
+    + createEntry(title: String, body: String): void
+    + findEntryById(id: int): Entry
+    + updateEntry(id: int, title: String, body: String): void
+    + deleteEntry(i: int): void
+    + getUsername(): String
+    + isPasswordCorrect(password: String): boolean
+
+
+}
+
+class Entry {
+    - id: int
+    - title: String
+    - body: String
+    - dateCreated: LocalDateTime
+
+    + Entry(id: int, title: String, body: String)
+    + getId(): int
+    + getTitle(): String
+    + getBody(): String
+    + update(title: String, body: String): void
+ }
+
+
+class Diaries{
+    - diaries: List<Diary>
+
+    + add(username: String, password: String): void
+    + findByUsername(username: String): Diary
+    + delete(username: String, password: String): void
+    + size(): int
+
+}
+Diaries "1" o-- "0..*" Diary : manages
+Diary "1" *-- "0..*" Entry : contains
+
+@enduml

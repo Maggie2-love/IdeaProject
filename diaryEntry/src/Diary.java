@@ -10,7 +10,12 @@ public class Diary {
     private int nextEntryId = 1;
 
 
-
+public String getUsername() {
+    return username;
+}
+public boolean isPasswordCorrect(String password) {
+    return this.password.equals(password);
+}
 
     public Diary(String username, String password) {
         this.username = username;
